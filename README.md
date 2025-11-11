@@ -19,3 +19,4 @@ If you are developing a production application, we recommend using TypeScript wi
 - Реализована очистка данных задач при выходе из аккаунта
 - Улучшена логика редактирования задач, добавлена обработка ошибок
 
+pull
